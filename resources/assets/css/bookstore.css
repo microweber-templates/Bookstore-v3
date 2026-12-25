@@ -1,0 +1,246 @@
+/* =============================================================================
+   Bookstore template — identity CSS.
+   Ported from the legacy Bookstore template's design-assignments layer
+   (assets/design-styles/design-assignments.css). It is the token to component
+   bridge: it reads the --mw-* custom properties from design-vars.css and paints
+   the ported Base layout skins (header/features/videos/gallery/content/blog/
+   testimonials/footers) with the warm sandy-orange Bookstore identity.
+   Everything is scoped under body.Bookstore so it never leaks into other
+   templates sharing the same frontend bundle.
+   ============================================================================= */
+
+body.Bookstore {
+  background-color: var(--mw-background-color);
+  color: var(--mw-body-color);
+  font-size: var(--mw-body-font-size);
+  line-height: var(--mw-line-height);
+  letter-spacing: var(--mw-letter-spacing);
+  font-weight: var(--mw-font-weight);
+  text-transform: var(--mw-text-transform);
+  font-family: var(--mw-font-family-sans-serif);
+}
+
+body.Bookstore img {
+  max-width: 100%;
+}
+
+/* ---- Sections ---------------------------------------------------------- */
+body.Bookstore section.section {
+  background-color: var(--mw-section-background-color);
+}
+
+/* ---- Headings ---------------------------------------------------------- */
+body.Bookstore h1,
+body.Bookstore h2,
+body.Bookstore h3,
+body.Bookstore h4,
+body.Bookstore h5,
+body.Bookstore h6 {
+  color: var(--mw-heading-color);
+  text-transform: var(--mw-text-transform);
+  font-weight: var(--mw-font-weight);
+  letter-spacing: var(--mw-letter-spacing);
+  line-height: var(--mw-line-height);
+}
+
+@media screen and (min-width: 615px) {
+  body.Bookstore h1 { font-size: var(--mw-heading-one); }
+  body.Bookstore h2 { font-size: var(--mw-heading-two); }
+  body.Bookstore h3 { font-size: var(--mw-heading-three); }
+  body.Bookstore h4 { font-size: var(--mw-heading-four); }
+  body.Bookstore h5 { font-size: var(--mw-heading-five); }
+  body.Bookstore h6 { font-size: var(--mw-heading-six); }
+}
+
+body.Bookstore p {
+  font-size: var(--mw-paragraph-size);
+  color: var(--mw-paragraph-color);
+  line-height: var(--mw-line-height);
+  letter-spacing: var(--mw-letter-spacing);
+}
+
+body.Bookstore ul li a {
+  line-height: var(--mw-line-height);
+  letter-spacing: var(--mw-letter-spacing);
+  font-size: var(--mw-links-font-size);
+}
+
+/* ---- Links ------------------------------------------------------------- */
+body.Bookstore .btn-link,
+body.Bookstore a {
+  color: var(--mw-link-color);
+  line-height: var(--mw-line-height);
+  letter-spacing: var(--mw-letter-spacing);
+}
+body.Bookstore .btn-link i:before,
+body.Bookstore a i:before {
+  color: var(--mw-link-color);
+}
+body.Bookstore a i:before {
+  color: var(--mw-primary-color);
+}
+
+body.Bookstore section.section a:not(.btn-primary, .btn-secondary, .btn-outline-primary, .btn-outline-secondary, .btn-outline, .btn-default) {
+  text-decoration: var(--mw-text-decoration);
+  text-decoration-thickness: var(--mw-text-decoration-thickness);
+  text-underline-offset: var(--mw-text-underline-offset);
+  text-decoration-color: var(--mw-text-decoration-color);
+}
+
+/* ---- Buttons ----------------------------------------------------------- */
+body.Bookstore .btn:not(.btn-link) {
+  border-radius: var(--mw-btn-border-radius);
+  border-color: var(--mw-btn-border-color);
+  border-width: var(--mw-btn-border-size);
+  border-style: var(--mw-btn-border-style);
+  font-size: var(--mw-btn-font-size);
+  color: var(--mw-btn-text-color);
+}
+body.Bookstore .btn:not(.btn-link, .btn-sm) {
+  padding-block: var(--mw-btn-padding-block);
+  padding-inline: var(--mw-btn-padding-inline);
+}
+body.Bookstore .btn.btn-primary,
+body.Bookstore .btn:not(.btn-secondary):not(.btn-outline):not(.btn-link) {
+  background-color: var(--mw-btn-background-color);
+  color: var(--mw-btn-text-color);
+  border-color: var(--mw-btn-border-color);
+}
+body.Bookstore .btn.btn-primary:hover,
+body.Bookstore .btn.btn-primary:active,
+body.Bookstore .btn:not(.btn-secondary):not(.btn-outline):not(.btn-link):hover,
+body.Bookstore .btn:not(.btn-secondary):not(.btn-outline):not(.btn-link):active {
+  background-color: var(--mw-btn-background-hover-color);
+  color: var(--mw-btn-text-hover-color);
+}
+body.Bookstore .btn.btn-secondary {
+  background-color: var(--mw-btn-secondary-background-color) !important;
+  color: var(--mw-btn-secondary-text-color) !important;
+  border-color: var(--mw-btn-secondary-border-color) !important;
+}
+body.Bookstore .btn.btn-secondary:hover,
+body.Bookstore .btn.btn-secondary:active {
+  background-color: var(--mw-btn-secondary-background-hover-color) !important;
+  color: var(--mw-btn-secondary-text-hover-color) !important;
+}
+body.Bookstore .btn.btn-outline,
+body.Bookstore .btn.btn-outline-primary,
+body.Bookstore .btn.btn-outline-secondary {
+  background-color: var(--mw-btn-outline-background-color) !important;
+  color: var(--mw-btn-outline-text-color) !important;
+  border-color: var(--mw-btn-outline-border-color) !important;
+}
+body.Bookstore .btn.btn-outline:hover,
+body.Bookstore .btn.btn-outline-primary:hover,
+body.Bookstore .btn.btn-outline-secondary:hover {
+  background-color: var(--mw-btn-outline-background-hover-color) !important;
+  color: var(--mw-btn-outline-text-hover-color) !important;
+}
+
+/* ---- Header ------------------------------------------------------------ */
+body.Bookstore .header-background,
+body.Bookstore .mw-vhmbgr-active-popup {
+  background-color: var(--mw-header-background-color) !important;
+  padding-block: var(--mw-header-padding-block);
+}
+body.Bookstore .header-background a,
+body.Bookstore .mw-vhmbgr-active-popup a {
+  color: var(--mw-header-link-color) !important;
+}
+body.Bookstore .header-background a:hover,
+body.Bookstore .mw-vhmbgr-active-popup a:hover {
+  color: var(--mw-header-link-hover-color) !important;
+  background-color: var(--mw-header-link-background-hover-color) !important;
+}
+body.Bookstore .header-background ul li a {
+  font-size: var(--mw-header-font-size) !important;
+}
+
+/* Sticky navigation wrapper (legacy header option). */
+body.Bookstore .mw-header-sticky-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+/* ---- Top header -------------------------------------------------------- */
+body.Bookstore .header-top {
+  background-color: var(--mw-top-header-background-color);
+}
+body.Bookstore .header-top i.mdi,
+body.Bookstore .header-top a {
+  color: var(--mw-top-header-link-color);
+}
+body.Bookstore .header-top i:before {
+  color: var(--mw-top-header-primary-color);
+}
+
+/* ---- Footer ------------------------------------------------------------ */
+body.Bookstore .footer-background {
+  position: relative;
+  background-color: var(--mw-footer-background-color);
+}
+body.Bookstore .footer-background a {
+  color: var(--mw-footer-link-color);
+  font-size: var(--mw-footer-font-size);
+}
+body.Bookstore .footer-background a:hover {
+  color: var(--mw-footer-link-hover-color);
+}
+body.Bookstore .footer-background i:before {
+  color: var(--mw-footer-primary-color);
+}
+body.Bookstore .footer-background h1,
+body.Bookstore .footer-background h2,
+body.Bookstore .footer-background h3,
+body.Bookstore .footer-background h4,
+body.Bookstore .footer-background h5,
+body.Bookstore .footer-background h6,
+body.Bookstore .footer-background p,
+body.Bookstore .footer-background span,
+body.Bookstore .footer-background small {
+  color: var(--mw-footer-text-color);
+}
+body.Bookstore .footer-background .btn {
+  background-color: var(--mw-footer-button-background-color) !important;
+  color: var(--mw-footer-button-text-color) !important;
+  border-color: var(--mw-footer-button-background-color) !important;
+}
+body.Bookstore .footer-background .btn:hover {
+  background-color: var(--mw-footer-button-background-hover-color) !important;
+  color: var(--mw-footer-button-text-hover-color) !important;
+}
+
+/* ---- Dark-background sections ------------------------------------------ */
+body.Bookstore .mw-layout-dark-background h1,
+body.Bookstore .mw-layout-dark-background h2,
+body.Bookstore .mw-layout-dark-background h3,
+body.Bookstore .mw-layout-dark-background h4,
+body.Bookstore .mw-layout-dark-background h5,
+body.Bookstore .mw-layout-dark-background h6,
+body.Bookstore .mw-layout-dark-background p,
+body.Bookstore .mw-layout-dark-background small,
+body.Bookstore .mw-layout-dark-background ul li a {
+  color: var(--mw-text-on-dark-background-color);
+}
+
+/* ---- Back-to-top control ----------------------------------------------- */
+body.Bookstore #to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1040;
+  padding: 12px 15px !important;
+  border-radius: 0 !important;
+  border: none !important;
+  background-color: var(--mw-btn-background-color);
+  color: var(--mw-btn-text-color);
+}
+
+/* ---- Utility ----------------------------------------------------------- */
+body.Bookstore .hover-primary:hover {
+  background-color: var(--mw-link-color);
+}
+body.Bookstore .hover-primary:hover * {
+  color: var(--mw-text-on-dark-background-color) !important;
+}
